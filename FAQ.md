@@ -5,12 +5,14 @@ _Or how do I take control of the Visualization Placement in MY web page_
 ```
      this.marshaller = new HipieDDL.Marshaller();
 ```
-2. Initialize it with the URL to your DDL:`
+2. Initialize it with the URL to your DDL:
+```
     this.marshaller.url(this._url, function (response) {
         //  My DIV Creation will go here   ---
     }
-`
-3. Create your own DIV elements and place the HipieDDL created widgets within them:`
+````
+3. Create your own DIV elements and place the HipieDDL created widgets within them:
+```
             for (var key in context.marshaller.dashboards) {
                 var dashboard = context.marshaller.dashboards[key];
                 for (var key2 in dashboard.visualizations) {
@@ -30,9 +32,10 @@ _Or how do I take control of the Visualization Placement in MY web page_
                     }
                 }
             }
-`
-4. Kick start the whole DDL process, by fetching the default data:`
+```
+4. Kick start the whole DDL process, by fetching the default data:
+```
             for (var key in dashboard.datasources) {
                 dashboard.datasources[key].fetchData({}, true);
             }
-`
+```
