@@ -1,7 +1,7 @@
 The _HPCC Visualisation Framework_ provides users and developers a way to simplify the construction of visualizations and dashboards for Big Data on the HPCC Platform. 
 
 # Getting Started
-Installation details for both  [users](https://github.com/Evan1415/hpcc_viz/wiki#end-users) and  [developers](https://github.com/Evan1415/hpcc_viz/wiki#developers) are found below. 
+Installation details for both  [users](https://github.com/hpcc-systems/Visualization/wiki#end-users) and  [developers](https://github.com/hpcc-systems/Visualization/wiki#developers) are found below. 
 
 What follow are a number of examples that illustrate how to use the HPCC platform, and we begin with the obligatory hello world example!
 ```html
