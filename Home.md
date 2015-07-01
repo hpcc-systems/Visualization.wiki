@@ -1,4 +1,5 @@
 # Getting Started
+_Welcome_
 ## End Users
 * [Bower Releases](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
 * [GitHub Releases](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Releases)
