@@ -2,6 +2,7 @@
 _Welcome_
 ## End Users
 * [Bower Releases](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
+Some info on Bower
 * [GitHub Releases](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Releases)
 * [GitHub Sources](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Sources)
 
