@@ -131,7 +131,6 @@ Instead of inserting data manually the .testData() method calls the data in this
 End Users can interact with the framework in the following ways
 
 * [Bower Releases](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
-Some info on Bower
 * [GitHub Releases](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Releases)
 * [GitHub Sources](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Sources)
 
