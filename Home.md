@@ -1,8 +1,9 @@
 The _HPCC Visualisation Framework_ provides users and developers a way to simplify the construction of visualizations and dashboards for Big Data on the HPCC Platform. 
 
 # Getting Started
-In this example "Hello World" is outputted in a d3 textbox widget. 
+Installation details for both  [users](https://github.com/Evan1415/hpcc_viz/wiki#end-users) and  [developers](https://github.com/Evan1415/hpcc_viz/wiki#developers) are found below. 
 
+What follow are a number of examples that illustrate how to use the HPCC platform, and we begin with the obligatory hello world example!
 ```html
 <!doctype html>
 <html>
