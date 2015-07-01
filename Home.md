@@ -1,5 +1,8 @@
+The _HPCC Visualisation Framework_ provides users and developers a way to simplify the construction of visualizations and dashboards for Big Data on the HPCC Platform. 
+
 # Getting Started
-_Welcome_
+
+
 ## End Users
 * [Bower Releases](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
 Some info on Bower
