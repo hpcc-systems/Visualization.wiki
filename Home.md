@@ -1,5 +1,3 @@
-Welcome to the Visualization wiki!
-
 # Getting Started
 ## End Users
 * [Bower Releases](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
