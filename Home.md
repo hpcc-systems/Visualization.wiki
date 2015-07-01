@@ -4,12 +4,15 @@ The _HPCC Visualisation Framework_ provides users and developers a way to simpli
 
 
 ## End Users
+End Users can interact with the framework in the following ways
+
 * [Bower Releases](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
 Some info on Bower
 * [GitHub Releases](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Releases)
 * [GitHub Sources](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Sources)
 
 ## Developers
+The following details how developers will build the framework from the sources
 * [Building from sources](https://github.com/hpcc-systems/Visualization/wiki/Building-From-Sources)
 
 # Other
