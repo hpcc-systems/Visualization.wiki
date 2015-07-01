@@ -8,5 +8,5 @@ _Welcome_
 ## Developers
 * [Building from sources](https://github.com/hpcc-systems/Visualization/wiki/Building-From-Sources)
 
-# Misc
+# Other
 * [FAQ](https://github.com/hpcc-systems/Visualization/wiki/FAQ)
