@@ -21,4 +21,8 @@ Assuming the user is comfortable with how GitHub Pages works, let's now incorpor
 
 Jekyll powers GitHub Pages and it is a _blog aware, static site generator in Ruby_.
 
-The following two links should be all that is needed to get up to speed with what Jekyll _is_ and what Jekyll _does_ . 
+The following two links should be all that is needed to get up to speed with what Jekyll _is_ and what Jekyll _does_.
+
+[http://jekyllrb.com/] (Jekyll installation) 
+
+[http://jekyllbootstrap.com/] (Jekyll bootstrap tutorial)
