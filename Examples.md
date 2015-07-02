@@ -1,5 +1,5 @@
-# Hello World 
-## AMD version
+## Hello World 
+### AMD version
 By AMD version, we simply mean the inclusion of the RequireJS package/library.
 ``` html
 <!doctype html>
@@ -146,4 +146,28 @@ By AMD version, we simply mean the inclusion of the RequireJS package/library.
 </body>
 </html>
 ```
-## Non-AMD version
+### Non-AMD version
+
+
+## AM Bar Chart 
+### AMD Version
+### Non-AMD Version 
+
+
+## Pie Chart 
+### AMD Version
+### Non-AMD Version
+
+
+## Grid Layout
+### AMD Version
+### Non-AMD Version
+
+
+## Marshaller
+### AMD Version
+### Non-AMD Version
+
+
+
+
