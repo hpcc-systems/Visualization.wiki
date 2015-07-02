@@ -4,7 +4,7 @@ This page is aimed at developers who wish to build the framework from sources i.
 
 The structure is organised in the following manner
 
- apps demos src extra_files 
+ ``` apps demos src extra_files ```
 
 and changing into
  
