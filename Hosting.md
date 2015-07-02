@@ -46,8 +46,8 @@ and change into this directory
 
 and inspecting it's contents it should have the following structure
 
-_config.yml	_site
+``` _config.yml	_site
 _includes	about.md
 _layouts	css
 _posts		feed.xml
-_sass		index.html
+_sass		index.html ```
