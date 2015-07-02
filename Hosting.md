@@ -16,3 +16,9 @@ The process of setting up a website hosted on GitHub is explained here
 
 and when the user is comfortable with establishing a new Project Page or Organisation Page we will then move onto 
 using GutHub Pages with Jekyll. 
+
+Assuming the user is comfortable with how GitHub Pages works, let's now incorporate them with Jekyll.
+
+Jekyll powers GitHub Pages and it is a _blog aware, static site generator in Ruby_.
+
+The following two links should be all that is needed to get up to speed with what Jekyll _is_ and what Jekyll _does_ . 
