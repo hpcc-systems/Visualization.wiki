@@ -29,3 +29,25 @@ The following two links should be all that is needed to get up to speed with wha
 
 [Jekyll]: http://jekyllrb.com/
 [Jekyll bootstrap]: http://jekyllbootstrap.com/
+
+
+To install Jekyll, run the following command in the directory that will contain your website
+
+   gem install jekyll
+
+now, we have Jekyll installed in our web directory. We use the following command to create a new Jekyll directory
+that will contain the boilerplate Jekyll code that will contain the webpage files 
+
+  jekyll new website_directory
+
+and change into this directory
+
+  cd website_directory
+
+and inspecting it's contents it should have the following structure
+
+_config.yml	_site
+_includes	about.md
+_layouts	css
+_posts		feed.xml
+_sass		index.html
