@@ -1,5 +1,5 @@
-## Hello World 
-# AMD version
+# Hello World 
+## AMD version
 ``` html
 <!doctype html>
 <html>
@@ -145,4 +145,4 @@
 </body>
 </html>
 ```
-# Non-AMD version
+## Non-AMD version
