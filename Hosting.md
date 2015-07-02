@@ -51,3 +51,13 @@ _includes	about.md
 _layouts	css
 _posts		feed.xml
 _sass		index.html ```
+
+and [http://jekyllbootstrap.com/lessons/jekyll-introduction.html#toc_6](here) gives a good explanation of the purpose of each of these files. 
+
+To host the webpage locally, run the following 
+
+  ``` jekyll serve ```
+
+and open a web browser and search 
+
+  ``` http://localhost:4000 ``` 
