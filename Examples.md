@@ -147,7 +147,7 @@ By AMD version, we simply mean the inclusion of the RequireJS package/library.
 </html>
 ```
 ### Non-AMD version
-
+By Non-AMD we mean the use of gulp.js instead of require.js
 
 ## AM Bar Chart 
 ### AMD Version
