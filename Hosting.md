@@ -6,13 +6,13 @@
 
 into the prompt and now enjoy your widget hosted online! 
 
-
+RawGit should be used for the early dev/testing stage, GitHub Pages is a much more efficient method of hosting. 
 
 ## GitHub Pages and Jekyll
 
-There is good documentation on how to do this here 
+The process of setting up a website hosted on GitHub is explained here
 
-    https://help.github.com/categories/github-pages-basics/
+    https://help.github.com/articles/creating-pages-with-the-automatic-generator/
 
-which will allow a custom domain name. 
-
+and when the user is comfortable with establishing a new Project Page or Organisation Page we will then move onto 
+using GutHub Pages with Jekyll. 
