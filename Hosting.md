@@ -61,3 +61,5 @@ To host the webpage locally, run the following
 and open a web browser and search 
 
   ``` http://localhost:4000 ``` 
+
+The beauty of this is we can push this to the repo from where the website will be hosted and all content can be managed by Jekyll locally and always saved by GitHub - also there will be no hosting problems in relation to updating the site, in contrast to the case of RawGit. 
