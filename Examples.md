@@ -1,5 +1,6 @@
 # Hello World 
 ## AMD version
+By AMD version, we simply mean the inclusion of the RequireJS package/library.
 ``` html
 <!doctype html>
 <html>
