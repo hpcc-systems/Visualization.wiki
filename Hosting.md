@@ -23,6 +23,6 @@ Jekyll powers GitHub Pages and it is a _blog aware, static site generator in Rub
 
 The following two links should be all that is needed to get up to speed with what Jekyll _is_ and what Jekyll _does_.
 
-[http://jekyllrb.com/] 
+[http://jekyllrb.com/] ()
 
-[http://jekyllbootstrap.com/] 
+[http://jekyllbootstrap.com/] ()
