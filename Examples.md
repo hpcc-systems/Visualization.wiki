@@ -1,6 +1,8 @@
+The below examples illustrate how to build, from scratch, a widget in both its AMD and non AMD form. By AMD form, we simply mean that the mechanism from which the javascript files are opened is the RequireJS library and non AMD means we use gulp.js. Comments are used when appropriate.
+
+
 ## Hello World 
 ### [AMD version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/hello_hard.html)
-By AMD version, we simply mean the inclusion of the RequireJS package/library.
 ``` html
 <!doctype html>
 <html>
@@ -147,8 +149,6 @@ By AMD version, we simply mean the inclusion of the RequireJS package/library.
 </html>
 ```
 ### [Non-AMD version](https://rawgit.com/Evan1415/hpcc_gulp/master/demos/hello_hard_namd.html)
-By Non-AMD we mean the use of gulp.js instead of require.js
-
 ``` html
 <!doctype html>
 <html>
