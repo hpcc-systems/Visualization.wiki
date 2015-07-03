@@ -219,7 +219,82 @@ By Non-AMD we mean the use of gulp.js instead of require.js
 
 ## AM Bar Chart 
 ### AMD Version
-### Non-AMD Version 
+### [Non-AMD Version](https://rawgit.com/Evan1415/hpcc_gulp/master/demos/bar_hard_namd.html)
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <title>Non-AMD Am Bar Chart</title>
+    <style>
+        .common_TextBox .common_Shape {
+            fill: #dcf1ff;
+            stroke: #1f77b4;
+        }
+        .common_Text {
+            fill: #000;
+            font-size: 12px;
+        }
+        .common_Shape {
+            fill: #1f77b4;
+            stroke: #1f77b4;
+        }
+        .thumb {
+            font-size: 12px;
+            padding: 2px 2px 2px 2px;
+            background: #f8f8f8;
+            border-radius: 5px;
+            border: 1px solid #e5e5e5;
+            display: inline-block;
+            overflow: hidden;
+        }
+        .small.thumb {
+            width: 100px;
+            height: 100px;
+        }
+        .large.thumb {
+            width: 500px;
+            height: 500px;
+        }
+    </style>
+
+    <script src="https://www.google.com/jsapi"></script>
+    <script src="../bower_components/d3/d3.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/amcharts.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/serial.js"></script>
+    <script src="../bower_components/colorbrewer/colorbrewer.js"></script>
+
+    <script src="../dist/hpcc-viz-common.js"></script>
+    <script src="../dist/hpcc-viz-api.min.js"></script>
+    <script src="../dist/hpcc-viz-chart.min.js"></script>
+    <script src="../dist/hpcc-viz-amchart.min.js"></script>
+
+    <script>
+        var graph = null;
+        google.load("visualization", "1", {
+            callback: doTest,
+            packages: ["corechart"]
+        });
+        function doTest() {
+            var timeoutStep = 500;
+            var timeoutIdx = 0;
+            setTimeout(function () {
+                displayCharts();
+            }, timeoutStep * timeoutIdx++);
+            function displayCharts() {
+                new amchart_Bar()
+                        .target("ambar")
+                        .testData()
+                        .render()
+                ;
+            }
+        }
+    </script>
+</head>
+<body>
+<div id="ambar" class="large thumb"></div>
+</body>
+</html> 
 
 
 ## Pie Chart 
@@ -235,6 +310,5 @@ By Non-AMD we mean the use of gulp.js instead of require.js
 ## Marshaller
 ### AMD Version
 ### Non-AMD Version
-
 
 
