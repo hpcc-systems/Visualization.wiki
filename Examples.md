@@ -220,6 +220,7 @@ By Non-AMD we mean the use of gulp.js instead of require.js
 ## AM Bar Chart 
 ### AMD Version
 ### [Non-AMD Version](https://rawgit.com/Evan1415/hpcc_gulp/master/demos/bar_hard_namd.html)
+```html
 <!doctype html>
 <html>
 <head>
@@ -295,7 +296,7 @@ By Non-AMD we mean the use of gulp.js instead of require.js
 <div id="ambar" class="large thumb"></div>
 </body>
 </html> 
-
+```
 
 ## Pie Chart 
 ### AMD Version
