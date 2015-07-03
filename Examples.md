@@ -149,6 +149,74 @@ By AMD version, we simply mean the inclusion of the RequireJS package/library.
 ### Non-AMD version
 By Non-AMD we mean the use of gulp.js instead of require.js
 
+``` html
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <!-- CSS Styling -->
+    <style>
+        .common_TextBox .common_Shape {
+            fill: #dcf1ff;
+            stroke: #1f77b4;
+        }
+
+        .common_Text {
+            fill: #000;
+            font-size: 12px;
+        }
+
+        .common_Shape {
+            fill: #1f77b4;
+            stroke: #1f77b4;
+        }
+
+        .thumb {
+            font-size: 12px;
+            padding: 2px 2px 2px 2px;
+            background: #f8f8f8;
+            border-radius: 5px;
+            border: 1px solid #e5e5e5;
+            display: inline-block;
+            overflow: hidden;
+        }
+
+        .small.thumb {
+            width: 100px;
+            height: 100px;
+        }
+    </style>
+    <link rel="stylesheet" href="../dist/hpcc-viz.min.css">
+    <!-- google api -->
+    <script src="https://www.google.com/jsapi"></script>
+    <!-- d3 -->
+    <script src="../bower_components/d3/d3.js"></script>
+    <!-- for gulp.js -->
+    <script src="../dist/hpcc-viz-common.js"></script>
+    <script>
+        var graph = null;
+        google.load("visualization", "1", {
+            callback: doTest,
+            packages: ["corechart"]
+        });
+
+        function doTest() {
+            new common_TextBox()
+                    .text("Text\nBox")
+                    .target("textBox")
+                    .render()
+            ;
+        }
+    </script>
+</head>
+<body onload="doTest">
+<div id="textBox" class="small thumb"></div>
+</body>
+</html>
+```
+
+
 ## AM Bar Chart 
 ### AMD Version
 ### Non-AMD Version 
