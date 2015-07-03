@@ -1,5 +1,5 @@
 ## Hello World 
-### AMD version
+### [AMD version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/hello_hard.html)
 By AMD version, we simply mean the inclusion of the RequireJS package/library.
 ``` html
 <!doctype html>
@@ -146,7 +146,7 @@ By AMD version, we simply mean the inclusion of the RequireJS package/library.
 </body>
 </html>
 ```
-### Non-AMD version
+### [Non-AMD version](https://rawgit.com/Evan1415/hpcc_gulp/master/demos/hello_hard_namd.html)
 By Non-AMD we mean the use of gulp.js instead of require.js
 
 ``` html
@@ -235,7 +235,6 @@ By Non-AMD we mean the use of gulp.js instead of require.js
 ## Marshaller
 ### AMD Version
 ### Non-AMD Version
-
 
 
 
