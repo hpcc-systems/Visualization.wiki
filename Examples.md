@@ -147,18 +147,6 @@ The below examples illustrate how to build, from scratch, a widget in both its A
     <meta http-equiv="X-UA-Compatible" content="chrome=1">
     <title>Non-AMD Am Bar Chart</title>
     <style>
-        .common_TextBox .common_Shape {
-            fill: #dcf1ff;
-            stroke: #1f77b4;
-        }
-        .common_Text {
-            fill: #000;
-            font-size: 12px;
-        }
-        .common_Shape {
-            fill: #1f77b4;
-            stroke: #1f77b4;
-        }
         .thumb {
             font-size: 12px;
             padding: 2px 2px 2px 2px;
