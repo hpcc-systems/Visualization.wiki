@@ -390,4 +390,38 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 
 ## Marshaller
 ### AMD Version
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
+    <script> require.config({
+        paths: {
+            "css": "http://rawgit.com/guybedford/require-css/0.1.8/css.min",
+            "css-builder": "http://rawgit.com/guybedford/require-css/0.1.8/css-builder.min",
+            "normalize": "http://rawgit.com/guybedford/require-css/0.1.8/normalize.min",
+            "async": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/async",
+            "propertyParser": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/propertyParser",
+            "goog": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/goog",
+            "d3": "http://rawgit.com/mbostock/d3/v3.5.5/d3.min",
+            "c3": "http://rawgit.com/masayuki0812/c3/0.4.10/c3.min",
+            "dagre": "http://rawgit.com/cpettitt/dagre/v0.7.1/dist/dagre.min",
+            "topojson": "http://rawgit.com/mbostock/topojson/v1.6.19/topojson",
+            "colorbrewer": "http://rawgit.com/jeanlauliac/colorbrewer/v1.0.0/colorbrewer",
+        }
+    });</script>
+</head>
+<body>
+<script>
+    require(["src/marshaller/Graph"], function (Graph) {
+        new Graph()
+                .size({width:800,height:500})
+                .target("widget-wrapper")
+                .testData()
+                .render()
+        ;
+    });
+</script>
+<div id="widget-wrapper"></div>
+</body>
+</html>
 ### Non-AMD Version
