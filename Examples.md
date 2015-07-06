@@ -138,6 +138,91 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 
 ## AM Bar Chart 
 ### AMD Version
+``` html
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <!--- Require Script ---> 
+    <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
+    <!--- Configuration Script --->
+    <script>
+        require.config({
+            paths: {
+                "css": "http://rawgit.com/guybedford/require-css/0.1.8/css.min",
+                "css-builder": "http://rawgit.com/guybedford/require-css/0.1.8/css-builder.min",
+                "d3": "http://rawgit.com/mbostock/d3/v3.5.5/d3.min",
+                "colorbrewer": "http://rawgit.com/jeanlauliac/colorbrewer/v1.0.0/colorbrewer",
+                "amcharts": "http://rawgit.com/arturgspb/bower-amcharts/v3.13.3/dist/amcharts/amcharts",
+                "amcharts.serial": "http://rawgit.com/arturgspb/bower-amcharts/v3.13.3/dist/amcharts/serial",
+                "amcharts.xy": "http://rawgit.com/arturgspb/bower-amcharts/v3.13.3/dist/amcharts/xy"
+            } ,
+
+            shim: {
+                "amcharts.serial": {
+                    deps: ["amcharts"],
+                    exports: "AmCharts",
+                    init: function() {
+                        AmCharts.isReady = true;
+                    }
+                },
+                "amcharts.xy": {
+                    deps: ["amcharts"],
+                    exports: "AmCharts",
+                    init: function() {
+                        AmCharts.isReady = true;
+                    }
+                }
+            }
+        });
+    </script>
+    <!--- Widget Script --->
+    <script>
+        require(["../src/amchart/Bar"], function (AmBar) {
+            new AmBar()
+                    .target("ambar")
+                    .columns(["Letter", "Frequency"])
+                    .data([
+                        ['A', .08167],
+                        ['B', .01492],
+                        ['C', .02782],
+                        ['D', .04253],
+                        ['E', .12702],
+                        ['F', .02288],
+                        ['G', .02015],
+                        ['H', .06094],
+                        ['I', .06966],
+                        ['J', .00153],
+                        ['K', .00772],
+                        ['L', .04025],
+                        ['M', .02406],
+                        ['N', .06749],
+                        ['O', .07507],
+                        ['P', .01929],
+                        ['Q', .00095],
+                        ['R', .05987],
+                        ['S', .06327],
+                        ['T', .09056],
+                        ['U', .02758],
+                        ['V', .00978],
+                        ['W', .02360],
+                        ['X', .00150],
+                        ['Y', .01974],
+                        ['Z', .00074],
+                    ])
+                    .render()
+            ;
+        });
+    </script>
+</head>
+<body>
+<h1>Frequency of Letters in a sentence </h1>
+<div id="ambar" class="xlarge thumb">
+</div>
+</body>
+</html>
+```
+
 ### [Non-AMD Version](https://rawgit.com/Evan1415/hpcc_gulp/master/demos/bar_hard_namd.html)
 ```html
 <!doctype html>
