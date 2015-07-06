@@ -329,7 +329,7 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 ```
 
 ## Pie Chart 
-### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/pie_hard.html)
+### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/Pie.html)
 ``` html
 
 <!doctype html>
