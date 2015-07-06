@@ -136,16 +136,16 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 ```
 
 
-## AM Bar Chart 
+## [AM Bar Chart](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/bar_hard.html) 
 ### AMD Version
 ``` html
 <!doctype html>
 <html>
 <head>
     <meta charset="utf-8">
-    <!--- Require Script ---> 
+    <!-- Require Script --> 
     <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
-    <!--- Configuration Script --->
+    <!-- Configuration Script -->
     <script>
         require.config({
             paths: {
@@ -176,7 +176,7 @@ The below examples illustrate how to build, from scratch, a widget in both its A
             }
         });
     </script>
-    <!--- Widget Script --->
+    <!-- Widget Script -->
     <script>
         require(["../src/amchart/Bar"], function (AmBar) {
             new AmBar()
