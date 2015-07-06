@@ -390,6 +390,7 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 
 ## Marshaller
 ### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/marsh.html)
+``` html
 <!DOCTYPE html>
 <html>
 <head>
@@ -424,4 +425,5 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 <div id="widget-wrapper"></div>
 </body>
 </html>
+```
 ### Non-AMD Version
