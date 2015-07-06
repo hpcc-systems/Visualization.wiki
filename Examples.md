@@ -328,14 +328,13 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 </html> 
 ```
 
-## Pie Chart 
+## [Pie Chart](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/pie_hard.html) 
 ### AMD Version
 ``` html
 <!doctype html>
 <html>
 <head>
     <meta charset="utf-8">
-    <link rel="stylesheet" type="text/css" href="../src/google/Pie.css">
     <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
     <link rel="stylesheet" type="text/css" href="test.css">
     <script>
