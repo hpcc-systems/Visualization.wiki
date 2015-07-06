@@ -1,4 +1,4 @@
-The below examples illustrate how to build, from scratch, a widget in both its AMD and non AMD form. By AMD form, we simply mean that the mechanism from which the javascript files are initialised, which is using [RequireJS](http://requirejs.org/). By non-AMD form we mean that the library files are built via the [gulp](http://gulpjs.com/) build system.  Comments are used when appropriate.
+The below examples illustrate how to build, from scratch, a widget in both its AMD and non AMD form. By AMD form, we simply mean that the mechanism from which the javascript files are initialised, which is using [RequireJS](http://requirejs.org/). By non-AMD form we mean that the library files are built via the [Gulp](http://gulpjs.com/) build system.  Comments are used when appropriate.
 
 
 ## Hello World 
