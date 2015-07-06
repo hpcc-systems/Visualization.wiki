@@ -331,6 +331,7 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 ## Pie Chart 
 ### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/pie_hard.html)
 ``` html
+
 <!doctype html>
 <html>
 <head>
@@ -342,19 +343,30 @@ The below examples illustrate how to build, from scratch, a widget in both its A
             paths: {
                 "css": "http://rawgit.com/guybedford/require-css/0.1.8/css.min",
                 "css-builder": "http://rawgit.com/guybedford/require-css/0.1.8/css-builder.min",
-                "goog": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/goog",
-                "d3": "http://rawgit.com/mbostock/d3/v3.5.5/d3.min",
-                "colorbrewer": "http://rawgit.com/jeanlauliac/colorbrewer/v1.0.0/colorbrewer",
                 "async": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/async",
-                "propertyParser": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/propertyParser"
+                "propertyParser": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/propertyParser",
+                "goog": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/goog",
+                "colorbrewer": "http://rawgit.com/jeanlauliac/colorbrewer/v1.0.0/colorbrewer",
+                "d3": "http://rawgit.com/mbostock/d3/v3.5.5/d3.min"
             }
         });
+
     </script>
     <script>
         require(["../src/google/Pie"], function (GPie) {
             new GPie()
                     .target("gpie")
-                    .testData()
+                    .columns(["Operating System", "Market Share"])
+                    .data([
+                        ["Windows 8", 23.5],
+                        ["Windows 7", 51.1],
+                        ["Windows Vista", 0.7],
+                        ["Other Windows", 0.5],
+                        ["Windows XP",3.3],
+                        ["Linux",5.5],
+                        ["Mac",10.2],
+                        ["Mobile",5.4]
+                    ])
                     .render()
             ;
         });
@@ -362,8 +374,9 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 </head>
 <body>
 <h1>Popularity of Operating Systems </h1>
-
 <div id="gpie" class="xlarge thumb"></div>
+</div>
+
 </body>
 </html>
 ```
