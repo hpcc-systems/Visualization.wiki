@@ -390,6 +390,7 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 
 ## Marshaller
 ### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/marsh.html)
+In this version of the Marshaller, we present an interactive, dynamic widget that visualises electoral data from the United States. 
 ``` html
 <!DOCTYPE html>
 <html>
