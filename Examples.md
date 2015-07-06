@@ -328,8 +328,8 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 </html> 
 ```
 
-## [Pie Chart](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/pie_hard.html) 
-### AMD Version
+## Pie Chart 
+### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/pie_hard.html)
 ``` html
 <!doctype html>
 <html>
