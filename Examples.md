@@ -330,6 +330,44 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 
 ## Pie Chart 
 ### AMD Version
+``` html
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" type="text/css" href="../src/google/Pie.css">
+    <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
+    <link rel="stylesheet" type="text/css" href="test.css">
+    <script>
+        require.config({
+            paths: {
+                "css": "http://rawgit.com/guybedford/require-css/0.1.8/css.min",
+                "css-builder": "http://rawgit.com/guybedford/require-css/0.1.8/css-builder.min",
+                "goog": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/goog",
+                "d3": "http://rawgit.com/mbostock/d3/v3.5.5/d3.min",
+                "colorbrewer": "http://rawgit.com/jeanlauliac/colorbrewer/v1.0.0/colorbrewer",
+                "async": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/async",
+                "propertyParser": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/propertyParser"
+            }
+        });
+    </script>
+    <script>
+        require(["../src/google/Pie"], function (GPie) {
+            new GPie()
+                    .target("gpie")
+                    .testData()
+                    .render()
+            ;
+        });
+    </script>
+</head>
+<body>
+<h1>Popularity of Operating Systems </h1>
+
+<div id="gpie" class="xlarge thumb"></div>
+</body>
+</html>
+```
 ### Non-AMD Version
 
 
