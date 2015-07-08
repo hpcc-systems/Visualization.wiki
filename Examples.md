@@ -370,34 +370,24 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 ### Non-AMD Version
 
 
-## Grid Layout
-### AMD Version
-### Non-AMD Version
-
-
 ## Marshaller
 ### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/marsh.html)
 In this version of the Marshaller, we present an interactive, dynamic widget that visualises electoral data from the United States. 
 ``` html
+
 <!DOCTYPE html>
 <html>
 <head>
     <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
+    <script src="../dist-amd/hpcc-viz.js"></script>
+    <script src="../dist-amd/hpcc-bundles.js"></script>
     <script> require.config({
         paths: {
-            "css": "http://rawgit.com/guybedford/require-css/0.1.8/css.min",
-            "css-builder": "http://rawgit.com/guybedford/require-css/0.1.8/css-builder.min",
-            "normalize": "http://rawgit.com/guybedford/require-css/0.1.8/normalize.min",
-            "async": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/async",
-            "propertyParser": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/propertyParser",
-            "goog": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/goog",
-            "d3": "http://rawgit.com/mbostock/d3/v3.5.5/d3.min",
-            "c3": "http://rawgit.com/masayuki0812/c3/0.4.10/c3.min",
-            "dagre": "http://rawgit.com/cpettitt/dagre/v0.7.1/dist/dagre.min",
-            "topojson": "http://rawgit.com/mbostock/topojson/v1.6.19/topojson",
-            "colorbrewer": "http://rawgit.com/jeanlauliac/colorbrewer/v1.0.0/colorbrewer",
+            "font-awesome": "../dist-amd/font-awesome/css/font-awesome.min",
+            "src": "../dist-amd"
         }
-    });</script>
+    });
+    </script>
 </head>
 <body>
 <script>
