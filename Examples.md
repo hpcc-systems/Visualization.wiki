@@ -26,30 +26,20 @@ The below examples illustrate how to build, from scratch, a widget in both its A
             stroke: #1f77b4;
         }
 
-        }
+        
     </style>
     <!-- RequireJS Library -->
     <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
-    <!-- Configuration Script -->
-    <script>require.config({
-        baseUrl: ".",
+    <!-- Configuration Scripts -->
+    <script src="../dist-amd/hpcc-viz.js"></script>
+    <script src="../dist-amd/hpcc-bundles.js"></script>
+    <script> require.config({
         paths: {
-            "requireLib": "../bower_components/requirejs/require",
-            "css": "../bower_components/require-css/css",
-            "css-builder": "../bower_components/require-css/css-builder",
-            "d3": "../bower_components/d3/d3",
+            "font-awesome": "../dist-amd/font-awesome/css/font-awesome.min",
+            "src": "../dist-amd"
         }
     });
-    if (window.location.hostname === "rawgit.com") {
-        require.config({
-            paths: {
-                "css": "http://rawgit.com/guybedford/require-css/0.1.8/css.min",
-                "css-builder": "http://rawgit.com/guybedford/require-css/0.1.8/css-builder.min",
-                "d3": "http://rawgit.com/mbostock/d3/v3.5.5/d3.min",
-                "src": "../src"
-            }
-        });
-    }</script>
+    </script>
     <!-- TextBox Widget Script -->
     <script>
         require(["../src/common/TextBox"], function (TextBox) {
@@ -66,6 +56,7 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 </div>
 </body>
 </html>
+
 ```
 ### [Non-AMD version](https://rawgit.com/Evan1415/hpcc_gulp/master/demos/hello_hard_namd.html)
 ``` html
@@ -338,20 +329,15 @@ The below examples illustrate how to build, from scratch, a widget in both its A
     <meta charset="utf-8">
     <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
     <link rel="stylesheet" type="text/css" href="test.css">
-    <script>
-        require.config({
-            paths: {
-                "css": "http://rawgit.com/guybedford/require-css/0.1.8/css.min",
-                "css-builder": "http://rawgit.com/guybedford/require-css/0.1.8/css-builder.min",
-                "async": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/async",
-                "propertyParser": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/propertyParser",
-                "goog": "http://rawgit.com/millermedeiros/requirejs-plugins/v1.0.3/src/goog",
-                "colorbrewer": "http://rawgit.com/jeanlauliac/colorbrewer/v1.0.0/colorbrewer",
-                "d3": "http://rawgit.com/mbostock/d3/v3.5.5/d3.min"
-            }
-        });
-
-    </script>
+    <script src="../dist-amd/hpcc-viz.js"></script>
+    <script src="../dist-amd/hpcc-bundles.js"></script>
+    <script> require.config({
+        paths: {
+            "font-awesome": "../dist-amd/font-awesome/css/font-awesome.min",
+            "src": "../dist-amd"
+        }
+    });
+    </script>cd 
     <script>
         require(["../src/google/Pie"], function (GPie) {
             new GPie()
@@ -379,6 +365,7 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 
 </body>
 </html>
+
 ```
 ### Non-AMD Version
 
