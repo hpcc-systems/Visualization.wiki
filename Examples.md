@@ -405,3 +405,66 @@ In this version of the Marshaller, we present an interactive, dynamic widget tha
 </html>
 ```
 ### Non-AMD Version
+``` html
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <title>HPCC Systems - Visualization Framework</title>
+    <link rel="stylesheet" href="test.css">
+
+    <script src="https://www.google.com/jsapi"></script>
+    <script src="https://maps.googleapis.com/maps/api/js"></script>
+    <script src="../bower_components/d3/d3.js"></script>
+    <script src="../bower_components/c3/c3.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/amcharts.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/serial.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/funnel.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/gauge.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/pie.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/radar.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/xy.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/gantt.js"></script>
+    <script src="../bower_components/dagre/index.js"></script>
+    <script src="../bower_components/colorbrewer/colorbrewer.js"></script>
+    <script src="../bower_components/topojson/topojson.js"></script>
+    <script src="../bower_components/d3-cloud/d3.layout.cloud.js"></script>
+
+    <script src="../dist/hpcc-viz-common.js"></script>
+    <script src="../dist/hpcc-viz-api.min.js"></script>
+    <script src="../dist/hpcc-viz-other.min.js"></script>
+    <script src="../dist/hpcc-viz-tree.min.js"></script>
+    <script src="../dist/hpcc-viz-chart.min.js"></script>
+    <script src="../dist/hpcc-viz-graph.min.js"></script>
+    <script src="../dist/hpcc-viz-c3chart.min.js"></script>
+    <script src="../dist/hpcc-viz-amchart.min.js"></script>
+    <script src="../dist/hpcc-viz-google.min.js"></script>
+    <script src="../dist/hpcc-viz-map.min.js"></script>
+    <script src="../dist/hpcc-viz-layout.min.js"></script>
+    <script src="../dist/hpcc-viz-marshaller.min.js"></script>
+
+    <script>
+        var graph = null;
+        google.load("visualization", "1", {
+            callback: doTest,
+            packages: ["corechart"]
+        });
+
+        function doTest() {
+            new marshaller_HTML()
+                    .size({width:800,height:500})
+                    .target("widget-wrapper")
+                    .testData()
+                    .render()
+            ;
+        }
+    </script>
+
+
+</head>
+<body onload="doTest">
+<div id="widget-wrapper"></div>
+</body>
+</html>
+```
