@@ -127,8 +127,8 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 ```
 
 
-## [AM Bar Chart](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/bar_hard.html) 
-### AMD Version
+## AM Bar Chart
+### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/bar_hard.html) 
 ``` html
 <!doctype html>
 <html>
@@ -367,8 +367,81 @@ The below examples illustrate how to build, from scratch, a widget in both its A
 </html>
 
 ```
-### Non-AMD Version
+### [Non-AMD Version] (http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/pie_namd.html)
+``` html
 
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <title>HPCC Systems - Visualization Framework</title>
+    <link rel="stylesheet" href="test.css">
+    <!--
+    Most scripts are optional, include only what you need
+    @TODO: shoud document dependencies in README
+    -->
+    <script src="https://www.google.com/jsapi"></script>
+    <script src="https://maps.googleapis.com/maps/api/js"></script>
+    <script src="../bower_components/d3/d3.js"></script>
+    <script src="../bower_components/c3/c3.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/amcharts.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/serial.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/funnel.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/gauge.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/pie.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/radar.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/xy.js"></script>
+    <script src="../bower_components/amcharts/dist/amcharts/gantt.js"></script>
+    <script src="../bower_components/dagre/index.js"></script>
+    <script src="../bower_components/colorbrewer/colorbrewer.js"></script>
+    <script src="../bower_components/topojson/topojson.js"></script>
+    <script src="../bower_components/d3-cloud/d3.layout.cloud.js"></script>
+
+    <script src="../dist/hpcc-viz-common.js"></script>
+    <script src="../dist/hpcc-viz-api.min.js"></script>
+    <script src="../dist/hpcc-viz-other.min.js"></script>
+    <script src="../dist/hpcc-viz-tree.min.js"></script>
+    <script src="../dist/hpcc-viz-chart.min.js"></script>
+    <script src="../dist/hpcc-viz-graph.min.js"></script>
+    <script src="../dist/hpcc-viz-c3chart.min.js"></script>
+    <script src="../dist/hpcc-viz-amchart.min.js"></script>
+    <script src="../dist/hpcc-viz-google.min.js"></script>
+    <script src="../dist/hpcc-viz-map.min.js"></script>
+    <script src="../dist/hpcc-viz-layout.min.js"></script>
+    <script src="../dist/hpcc-viz-marshaller.min.js"></script>
+
+    <script>
+        var graph = null;
+        google.load("visualization", "1", {
+            callback: doTest,
+            packages: ["corechart"]
+        });
+
+        function doTest() {
+            new google_Pie()
+                    .target("gpie")
+                    .columns(["Operating System", "Market Share"])
+                    .data([
+                        ["Windows 8", 23.5],
+                        ["Windows 7", 51.1],
+                        ["Windows Vista", 0.7],
+                        ["Other Windows", 0.5],
+                        ["Windows XP", 3.3],
+                        ["Linux", 5.5],
+                        ["Mac", 10.2],
+                        ["Mobile", 5.4]
+                    ])
+                    .render()
+            
+        }
+    </script>
+</head>
+<body onload="doTest">
+<div id="gpie" class="xlarge thumb"></div>
+</body>
+</html>
+```
 
 ## Marshaller
 ### [AMD Version](http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/marsh.html)
