@@ -1,0 +1,1 @@
+Here will be the documentation on the theme editor https://cdn.rawgit.com/mlzummo/Visualization/DEMO_CODE_4/apps/SampleSite/themeeditor.html
