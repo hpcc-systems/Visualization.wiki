@@ -7,7 +7,7 @@ The Theme Editor has two main modes
 
 which will be discussed now.
 
-# ThemeMode
+## [ThemeMode](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#thememode)
 
-# Non-ThemeMode
+## [Non-ThemeMode](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#non-thememode)
 
