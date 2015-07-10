@@ -6,7 +6,7 @@ The editor is broken into two sections. The main section (to the left of the pag
 ### Widgets
 By selecting the widgets option initialises the new sub-menu-bar that reads [Theme Editor](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#theme-editor), [View Themes](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#view-themes), [View Serials](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#view-serials) which have the following purposes
 
-###### Theme Editor 
+##### Theme Editor 
 This opens a box from where we can decide what widgets we want to include in the dashboard. By selecting a widget it simply will add that widget to the dashboard. 
 
 #### View Themes
