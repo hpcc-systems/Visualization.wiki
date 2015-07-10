@@ -18,47 +18,49 @@ This opens a new window with serialised themes in JSON format.
 ### Colors
 By selecting the Colors option initialises the new sub-menu-bar that reads [Container Colors](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#container-colors), [Ordinal Palette](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#ordinal-palette), [Rainbow Palette](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#rainbow-palette) which have the following purposes
 #### Container Colors
-
-
-
+In choosing this option, the user can customise the colors of the container within which the widget is contained, whether by using built-in themes or building them from scratch.
 
 #### Ordinal Palette
+This will change the colors of, say, the columns in a bar chart but in this case we can choose discrete, unrelated colours from the palette. There are number of options that if chosen will change the components of each individual widget.
+
 
 #### Rainbow Palette
+This has the same function as the Ordinal Palette but instead of unrelated colours the palette follows a continuous color change, making visualisations sometimes easier to interpret.
+
 
 ### Fonts
 By selecting the Fonts option initialises the new sub-menu-bar that reads [Title Font Family](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#title-font-family), [View Themes](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#title-font-size), [View Serials](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#font-family) and [Font Size]((https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#font-size) which have the following purposes
 
 
 #### Title Font Family 
+Changes the font of the title of each widget - available are most standardly used fonts.
 
 #### Title Font Size
+Changes the font size of the title of each widget.
 
 #### Font Family 
-
+Changes the font type of text within each widget.
 #### Font Size
-
+Changes the font size of the text within each widget.
 
 
 
 
 ### Layout
-By selecting the Layout option initialises the new sub-menu-bar that reads [Cell Density](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#cell-density)
+By selecting the Layout option initialises the new sub-menu-bar that reads [Cell Density](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#cell-density). Also, inside the layout page, there is a "drag" and "drop" option where the position of the chosen widgets in the dashboard can be interchanged, extended and moved into entirely new positions. Just drag and drop! 
+
 #### Cell Density
-
-
-
-
+The cell density is simply a tool to control the number of widgets that are allowed in the dashboard. By increasing the density, it increases the density of each widget, and so decreases the number of allowed widgets within the dashboard. By decreasing the density, more widgets are allowed in the dashboard, though readability issues may occur if the density is too small.
 
 The Theme Editor has two main modes
 
-1. [ThemeMode]()
-2. [Non-ThemeMode]()
+1. [ThemeMode](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#thememode)
+2. [Non-ThemeMode](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#non-thememode)
 
 which will be discussed now.
 
-## [ThemeMode](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#thememode)
+## ThemeMode
 
 
 
-## [Non-ThemeMode](https://github.com/hpcc-systems/Visualization/wiki/Theme-Editor#non-thememode)
+## Non-ThemeMode
