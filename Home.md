@@ -2,6 +2,15 @@ The _HPCC Visualisation Framework_ provides a comprehensive set of visualization
 It also adds a set of connectors and marshallers to make connecting visualizations to the HPCC Platform a trivial excercise. 
 
 # Getting Started
+The framework is available in a variety of packages and sources, it also support both Non-AMD and AMD paradigms for those who love/hate RequireJS and its kin.  
+
+The pre-built packages can be accessed from here:
+* CDN Server - 
+* Bower - 
+* GitHub -
+
+And the sources can be found here:
+* GitHub - (https://github.com/hpcc-systems/Visualization)
 
 ## End Users
 End Users can interact with the framework in the following ways
