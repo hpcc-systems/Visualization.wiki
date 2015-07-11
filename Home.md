@@ -5,16 +5,15 @@ It also adds a set of connectors and marshallers to make connecting visualizatio
 The framework is available in a variety of packages and sources, it also support both Non-AMD and AMD paradigms for those who love/hate RequireJS and its kin.  
 
 The pre-built packages can be accessed from here:
-* CDN Server - 
-* Bower - 
-* GitHub -
+* CDN Server (AMD) - http://viz.hpccsystems.com/v1.2.4/dist-amd/
+* CDN Server (Non AMD) - http://viz.hpccsystems.com/v1.2.4/dist/
+* Bower - ```hpcc-viz```
+* GitHub - https://github.com/hpcc-systems/Visualization/releases
 
 And the sources can be found here:
-* GitHub - (https://github.com/hpcc-systems/Visualization)
+* GitHub - https://github.com/hpcc-systems/Visualization
 
-## End Users
-End Users can interact with the framework in the following ways
-
+For more information about any of the above please see:
 * [Bower Releases](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
 * [GitHub Releases](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Releases)
 * [GitHub Sources](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Sources)
