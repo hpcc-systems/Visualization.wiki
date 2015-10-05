@@ -1,53 +1,33 @@
-# Getting Started
-Installation details for both  [users](https://github.com/hpcc-systems/Visualization/wiki#end-users) and  [developers](https://github.com/hpcc-systems/Visualization/wiki#developers) are found below. 
+#Prerequisites
+For the following examples you will need to include the framework, using one of the following:
+* CDN Server (AMD) - http://viz.hpccsystems.com/v1.6.6/dist-amd/
+* CDN Server (Non AMD) - http://viz.hpccsystems.com/v1.6.6/dist/
+* Bower - ```hpcc-viz```
+* GitHub - https://github.com/hpcc-systems/Visualization/releases
 
-What follow are a number of examples that illustrate how to use the HPCC platform, and we begin with the obligatory hello world example!
+##Hello World
 ```html
-<!doctype html>
-<html>
-<head>
-    <meta charset="utf-8">   
-    <link rel="stylesheet" type="text/css" href="../src/common/TextBox.css">
-    <link rel="stylesheet" type="text/css" href="../src/common/Text.css">
-    <link rel="stylesheet" type="text/css" href="../src/common/Shape.css">
-    <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
-    <script src="../src/config.js"></script>
+<body>
+    <div id="helloWorld" style="width:100%; height:100vh">
+    </div>
     <script>
         require(["../src/common/TextBox"], function (TextBox) {
             new TextBox()
-                    .target("helloWorld")
-                    .text("Hello\nWorld!")
-                    .render()
+                .target("helloWorld")
+                .text("Hello\nWorld!")
+                .render()
             ;
         });
     </script>
-</head>
-<body>
-<div id="helloWorld" style="width:100%; height:100vh">
-</div>
 </body>
-</html>
 ```
-
-RequireJS is called with the inclusion of
-
-    <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
-    
-and it allows the opening of all our js files without their inclusion in the header.
-
-
-### 2. A simple [Bar Chart] (http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/Bar.html)
-In this example we will just include a simple bar chart, embedding the source data in the actual html file. Loading files will come up later. 
-The data used illustrates the average frequency of letters that occur in a given sentence. 
+## 2. A simple [Column Chart] (http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/Bar.html)
+In this example we will just include a simple column chart, embedding the source data in the actual html file.  The data used illustrates the average frequency of letters that occur in a given sentence. 
 
 ``` html
-<!doctype html>
-<html>
-<head>
-    <meta charset="utf-8">
-    <link rel="stylesheet" type="text/css" href="../src/amchart/Bar.css">
-    <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
-    <script src="../src/config.js"></script>
+<body>
+<div id="ambar" style="width:100%; height:100vh">
+</div>
     <script>
         require(["../src/amchart/Bar"], function (AmBar) {
             new AmBar()
@@ -85,40 +65,22 @@ The data used illustrates the average frequency of letters that occur in a given
             ;
         });
     </script>
-</head>
-<body>
-<div id="ambar" style="width:100%; height:100vh">
-</div>
 </body>
-</html>
-
 ```
-
-### 3. A simple [Pie Chart] (http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/Pie.html)
+## 3. A simple [Pie Chart] (http://rawgit.com/Evan1415/hpcc_viz/master/HELLO_WORLD_EXAMPLES/Pie.html)
 In this example we display the most popular operating systems in a pie chart. 
 ``` html
-<!doctype html>
-<html>
-<head>
-    <meta charset="utf-8">
-    <link rel="stylesheet" type="text/css" href="../src/google/Pie.css">
-    <script src="http://rawgit.com/jrburke/requirejs/2.1.17/require.js"></script>
-    <script src="../src/config.js"></script>
+<body>
+<div id="gpie" style="width:100%; height:100vh">
+</div>
     <script>
         require(["../src/google/Pie"], function (GPie) {
             new GPie()
                     .target("gpie")
-                    .testData()
+                    .testData()  //TODO No longer supported!!!
                     .render()
             ;
         });
     </script>
-</head>
-<body>
-<div id="gpie" style="width:100%; height:100vh">
-</div>
-
 </body>
-</html>
 ```
-Instead of inserting data manually the .testData() method calls the data in this case, which is contained in INDChart.js
