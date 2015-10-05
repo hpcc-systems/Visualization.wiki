@@ -13,10 +13,11 @@ The pre-built packages can be accessed from here:
 And the sources can be found here:
 * GitHub - https://github.com/hpcc-systems/Visualization
 
-For more information about any of the above please see:
-* [Bower Releases](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
-* [GitHub Releases](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Releases)
-* [GitHub Sources](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Sources)
+# Getting Started:
+* [CDN Server (easiest)](https://github.com/hpcc-systems/Visualization/wiki/CDN-Releases)
+* [Bower Releases (intermediate)](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
+* [GitHub Releases (intermediate)](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Releases)
+* [GitHub Sources (advanced)](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Sources)
 
 ## Developers
 The following details how developers will build the framework from the sources
