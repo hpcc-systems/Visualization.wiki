@@ -1,7 +1,7 @@
 The _HPCC Visualisation Framework_ provides a comprehensive set of visualizations, adhering to a consistent set of interfaces. It includes wrappers for third party chart libraries (Google, C3 Charts, AM Charts etc.) as well as home grown visualizations (watch this space).
 It also adds a set of connectors and marshallers to make connecting visualizations to the HPCC Platform a trivial excercise. 
 
-# Getting Started
+# Package Overview
 The framework is available in a variety of packages and sources, it also supports both Non-AMD and AMD paradigms for those who love/hate RequireJS and its kin.  
 
 The pre-built packages can be accessed from here:
