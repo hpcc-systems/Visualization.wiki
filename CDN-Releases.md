@@ -1,4 +1,4 @@
-#AMD
+##AMD
 1 - Include the following in your html ```head``` section:
 ```javascript
 <head>
@@ -47,5 +47,8 @@
     });
 </script>
 ```
-#NON-AMD
+##NON-AMD
 _todo_
+
+##Related
+https://github.com/hpcc-systems/Visualization/wiki/Getting-Started
