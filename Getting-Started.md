@@ -1,9 +1,9 @@
 #Prerequisites
 For the following examples you will need to include the framework, using one of the following:
-* CDN Server (AMD) - http://viz.hpccsystems.com/v1.6.6/dist-amd/
-* CDN Server (Non AMD) - http://viz.hpccsystems.com/v1.6.6/dist/
-* Bower - ```hpcc-viz```
-* GitHub - https://github.com/hpcc-systems/Visualization/releases
+* [CDN Server (easiest)](https://github.com/hpcc-systems/Visualization/wiki/CDN-Releases)
+* [Bower Releases (intermediate)](https://github.com/hpcc-systems/Visualization/wiki/Bower-Releases)
+* [GitHub Releases (intermediate)](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Releases)
+* [GitHub Sources (advanced)](https://github.com/hpcc-systems/Visualization/wiki/GitHub-Sources)
 
 ##Hello World
 ```html
