@@ -1,4 +1,3 @@
-#Overview
 _(First time here?  See the "Executive Summary" below)_
 * [Including the Framework](https://github.com/hpcc-systems/Visualization/wiki/Including-the-Framework)
 * [My First Visualization](https://github.com/hpcc-systems/Visualization/wiki/My-First-Visualization)
