@@ -30,7 +30,7 @@ What makes the _HPCC Visualization Framework_ different from regular charting / 
 * Comms / Marshallers:  ASync jsonp request/response support for fetching data, both from generic services, but primarily for the HPCC Platform.
 
 # Package Distribution
-The framework is available as both pre-built packages as well as plain sources, it also supports both AMD (preferred) and Non-AMD paradigms (for those who love/hate RequireJS and its kin).
+The framework is available as a pre-built package or as plain sources, it also supports both AMD (preferred) and Non-AMD paradigms (for those who love/hate RequireJS and its kin).
 
 The pre-built packages can be found at (specific versions subject to change!):
 * CDN Server (AMD) - http://viz.hpccsystems.com/v1.6.6/dist-amd/
