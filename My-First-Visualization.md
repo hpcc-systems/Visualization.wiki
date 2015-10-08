@@ -1,11 +1,11 @@
 #My First Visualization
-This walkthough will:
+This walk-though will:
 * Embed a simple Column Chart in a web page.
 * Load it with some simple data.
 * Change some properties.
 * Handle a click event.
 
-1 - Use the CDN tserver to include the AMD version of the framework:
+1 - Use the CDN server to include the AMD version of the framework:
 _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wiki/Including-the-Framework) for more information_
 ```html
 <head>
@@ -51,7 +51,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </script>
 ```
 
-5 - Set the target ```div``` for the the visalization
+5 - Set the target ```div``` for the the visualization
 ```html
 <script>
     require(["src/chart/Column"], function (Column) {
@@ -64,7 +64,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 ```
 6 - Load some Data.  
 Note:  Data is loaded in two steps ```columns``` and ```data```.  The structure of the data has been designed to resemble a spreadsheet, where the columns call wold be row 0 and the data would be the rest.
-Note II:  The reason for two seperate calls, is that often you want to initialize a chart before the actual data arrives.
+Note II:  The reason for two separate calls, is that often you want to initialize a chart before the actual data arrives.
 ```html
 <script>
     require(["src/chart/Column"], function (Column) {
@@ -113,7 +113,7 @@ Note:  All public properties are "discoverable", this has many benefits, but for
 9 - Add an event handler
 Note:  In the future events will also be "discoverable" and will also be shown on the dermatology test page. 
 Note II:  The most common event is the "click" event, when fired it typically has the following params:
-* row:  The entore row of data associated with the click:  ["Math", 66, 72]
+* row:  The entire row of data associated with the click:  ["Math", 66, 72]
 * col:  The column title associated with the click:  "Year 1"
 * selected:  true/false/undefined if the visualization supports a selected/deselected mode this value will be true or false.
 ```html
