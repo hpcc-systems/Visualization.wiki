@@ -3,7 +3,7 @@ The pre-built framework is available at the following locations:
 * CDN Server (easiest, AMD Only)
 * Bower Package Manager (intermediate, AMD + Non-AMD)
 * GitHub Releases (advanced - AMD Only)
-Note:  The framework comes in two flavours AMD and Non-AMD, the AMD version includes all the dependencies in the pre-built "bundles", while the Non-AMD version will require you to manually include the dependencies (this is easier than it sounds).
+Note:  The framework comes in two flavors AMD and Non-AMD, the AMD version includes all the dependencies in the pre-built "bundles", while the Non-AMD version will require you to manually include the dependencies (this is easier than it sounds).
 Note II:  AMD Will only load the required dependencies as needed, IOW the C3 sources will not be loaded until you "require" your first C3 Chart.
 
 ##CDN Server
@@ -55,7 +55,7 @@ _todo_ - you can technically use the CDN server, but you will manually need to r
     <link rel="stylesheet" href="../bower_components/hpcc-viz/dist/hpcc-viz.min.css">
     <!--
     Most scripts are optional, include only what you need
-    @TODO: shoud document dependencies in README
+    @TODO: should document dependencies in README
     -->
     <script src="../bower_components/d3/d3.js"></script>
     <script src="../bower_components/colorbrewer/colorbrewer.js"></script>
@@ -101,7 +101,7 @@ _todo_ - you can technically use the CDN server, but you will manually need to r
 ```
 ##GitHub Releases
 ###AMD
-This is simlar to Bower except you need to manually download the built files from:  _todo_ insert URL to releases on GitHub
+This is similar to Bower except you need to manually download the built files from:  _todo_ insert URL to releases on GitHub
 ```html
 <head>
 ...
