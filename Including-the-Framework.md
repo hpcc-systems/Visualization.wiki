@@ -123,7 +123,7 @@ While you can technically use the CDN server, you will manually need to resolve 
 ```
 ##GitHub Releases
 ###AMD
-This is similar to Bower except you need to manually download the built files from:  _todo_ insert URL to releases on GitHub
+This is similar to Bower except you need to manually download the built files from:  https://github.com/hpcc-systems/Visualization/releases
 ```html
 <head>
 ...
@@ -141,4 +141,4 @@ This is similar to Bower except you need to manually download the built files fr
 </head>
 ```
 ###Non-AMD
-_todo_ - you can technically use the built files on the GitHub server, but you will manually need to resolve all the dependencies and since Bower will do that for you we recommend you use that...
+While you can technically use the built files on the GitHub server, you will manually need to resolve all the dependencies and since Bower will do that for you we recommend you use that...
