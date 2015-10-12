@@ -27,7 +27,7 @@ Note II:  AMD Will only load the required dependencies as needed, IOW the C3 sou
 </head>
 ```
 ###Non-AMD
-_todo_ - you can technically use the CDN server, but you will manually need to resolve all the dependencies and since Bower will do that for you we recommend you use that...
+While you can technically use the CDN server, you will manually need to resolve all the dependencies and since Bower will do that for you we recommend you use that...
 ##Bower Releases
 1. Install Bower:  _todo_ - include link to bower getting started
 2. ```bower install hpcc-viz```
