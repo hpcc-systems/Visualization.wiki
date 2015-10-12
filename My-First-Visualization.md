@@ -39,7 +39,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
         //...more to follow...
     });
 </script>
-
+```
 4 - Creates a new instance of the viz.
 ```html
 <script>
