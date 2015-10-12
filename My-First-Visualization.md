@@ -102,6 +102,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </script>
 ```
 8 - Changing some properties
+
 **Note**:  All public properties are "discoverable", this has many benefits, but for now this allows you to visit the [dermatology](http://rawgit.com/hpcc-systems/Visualization/master/demos/dermatology.html?src/chart/Column) test page to discover (and play with) a specific visualizations properties.
 ```html
 <script>
@@ -114,6 +115,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </script>
 ```
 9 - Add an event handler
+
 **Note**:  In the future events will also be "discoverable" and will also be shown on the dermatology test page.
  
 **Note II**:  The most common event is the "click" event, when fired it typically has the following params:
