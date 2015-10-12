@@ -23,7 +23,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 ...
 </head>
 ```
-2 - Add a target ```div``` to the ```body``` of your web page (Note:  The widget will automatically resize to fit this ```div```, so you will need to ensure it is not 0px height):
+2 - Add a target ```div``` to the ```body``` of your web page (**Note**:  The widget will automatically resize to fit this ```div```, so you will need to ensure it is not 0px height):
 ```html
 <body>
 ...
@@ -63,9 +63,9 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </script>
 ```
 6 - Load some Data.  
-Note:  Data is loaded in two steps ```columns``` and ```data```.  The structure of the data has been designed to resemble a spreadsheet, where the columns call would be row 0 and the data would be the rest.
+**Note**:  Data is loaded in two steps ```columns``` and ```data```.  The structure of the data has been designed to resemble a spreadsheet, where the columns call would be row 0 and the data would be the rest.
 
-Note II:  The reason for two separate calls, is that often you want to initialize a chart before the actual data arrives.
+**Note II**:  The reason for two separate calls, is that often you want to initialize a chart before the actual data arrives.
 ```html
 <script>
     require(["src/chart/Column"], function (Column) {
@@ -100,7 +100,7 @@ Note II:  The reason for two separate calls, is that often you want to initializ
 </script>
 ```
 8 - Changing some properties
-Note:  All public properties are "discoverable", this has many benefits, but for now this allows you to visit the [dermatology](http://rawgit.com/hpcc-systems/Visualization/master/demos/dermatology.html?src/chart/Column) test page to discover (and play with) a specific visualizations properties.
+**Note**:  All public properties are "discoverable", this has many benefits, but for now this allows you to visit the [dermatology](http://rawgit.com/hpcc-systems/Visualization/master/demos/dermatology.html?src/chart/Column) test page to discover (and play with) a specific visualizations properties.
 ```html
 <script>
     //  Some time later   ---
@@ -112,8 +112,8 @@ Note:  All public properties are "discoverable", this has many benefits, but for
 </script>
 ```
 9 - Add an event handler
-Note:  In the future events will also be "discoverable" and will also be shown on the dermatology test page. 
-Note II:  The most common event is the "click" event, when fired it typically has the following params:
+**Note**:  In the future events will also be "discoverable" and will also be shown on the dermatology test page. 
+**Note II**:  The most common event is the "click" event, when fired it typically has the following params:
 * row:  The entire row of data associated with the click:  ["Math", 66, 72]
 * col:  The column title associated with the click:  "Year 1"
 * selected:  true/false/undefined if the visualization supports a selected/deselected mode this value will be true or false.
