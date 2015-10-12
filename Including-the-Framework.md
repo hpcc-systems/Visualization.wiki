@@ -3,7 +3,9 @@ The pre-built framework is available at the following locations:
 * CDN Server (easiest, AMD Only)
 * Bower Package Manager (intermediate, AMD + Non-AMD)
 * GitHub Releases (advanced - AMD Only)
+
 Note:  The framework comes in two flavors AMD and Non-AMD, the AMD version includes all the dependencies in the pre-built "bundles", while the Non-AMD version will require you to manually include the dependencies (this is easier than it sounds).
+
 Note II:  AMD Will only load the required dependencies as needed, IOW the C3 sources will not be loaded until you "require" your first C3 Chart.
 
 ##CDN Server
