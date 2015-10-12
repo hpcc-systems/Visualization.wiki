@@ -31,8 +31,8 @@ The pre-built framework is available at the following locations:
 While you can technically use the CDN server, you will manually need to resolve all the dependencies and since Bower will do that for you we recommend you use that...
 
 ##Bower Releases
-1. Install Bower:  http://bower.io/#install-bower
-2. Create a local bower.json file:  
+1 - Install Bower:  http://bower.io/#install-bower
+2 - Create a local bower.json file:  
 ```javascript
 {
   "name": "wiki_bower",
@@ -47,7 +47,8 @@ While you can technically use the CDN server, you will manually need to resolve 
 }
 ``` 
 **Note**:  c3#0.4.10 depends on d3#<=3.5.0 which resolved to d3#3.5.0, hpcc-viz#1.6.6 depends on d3#^3.5.5 which resolved to d3#3.5.6 and in this case we force resolutions to using d3#~3.5.5 which resolved to d3#3.5.6
-3. In your web folder run ```bower install hpcc-viz```
+
+3 - In your web folder run ```bower install hpcc-viz```
 
 ###AMD
 ```html
