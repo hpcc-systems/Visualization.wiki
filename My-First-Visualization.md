@@ -100,7 +100,7 @@ Note II:  The reason for two separate calls, is that often you want to initializ
 </script>
 ```
 8 - Changing some properties
-Note:  All public properties are "discoverable", this has many benefits, but for now this allows you to visit the [dermatology](_todo_ - url) test page to discover (and play with) a specific visualizations properties.
+Note:  All public properties are "discoverable", this has many benefits, but for now this allows you to visit the [dermatology](http://rawgit.com/hpcc-systems/Visualization/master/demos/dermatology.html?src/chart/Column) test page to discover (and play with) a specific visualizations properties.
 ```html
 <script>
     //  Some time later   ---
@@ -126,6 +126,5 @@ Note II:  The most common event is the "click" event, when fired it typically ha
     ;
 </script>
 ```
-10 - The final worked example can be seen here [My-first-Visualization.html](_todo_ - URL to working example).
-You can see the sources here:  [My-first-Visualization.html](_todo_ - URL to sources)
-Note:  You will notice that the ```<head>``` section includes (yet) another way of using the sources - this "trick" allows demo html files in GitHub to be directly rendered using [rawgit.com](_todo_ URL to rawgit)
+10 - The final worked example can be seen here [My-first-Visualization.html](http://rawgit.com/hpcc-systems/Visualization/master/demos/wiki/My-first-Visualization.html).
+You can see the sources here:  [My-first-Visualization.html](https://github.com/hpcc-systems/Visualization/blob/master/demos/wiki/My-first-Visualization.html)
