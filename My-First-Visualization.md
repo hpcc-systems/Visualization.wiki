@@ -24,6 +24,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </head>
 ```
 2 - Add a target ```div``` to the ```body``` of your web page.
+
 **Note**:  The widget will automatically resize to fit this ```div```, so you will need to ensure it is not 0px height:
 ```html
 <body>
@@ -52,7 +53,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </script>
 ```
 
-5 - Set the target ```div``` for the the visualization
+5 - Set the target ```div``` for the the visualization.
 ```html
 <script>
     require(["src/chart/Column"], function (Column) {
@@ -64,6 +65,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </script>
 ```
 6 - Load some Data.  
+
 **Note**:  Data is loaded in two steps ```columns``` and ```data```.  The structure of the data has been designed to resemble a spreadsheet, where the columns call would be row 0 and the data would be the rest.
 
 **Note II**:  The reason for two separate calls, is that often you want to initialize a chart before the actual data arrives.
@@ -102,6 +104,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 ```
 
 8 - Changing some properties.
+
 **Note**:  All public properties are "discoverable", this has many benefits, but for now this allows you to visit the [dermatology](http://rawgit.com/hpcc-systems/Visualization/master/demos/dermatology.html?src/chart/Column) test page to discover (and play with) a specific visualizations properties.
 ```html
 <script>
@@ -113,7 +116,9 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
     ;
 </script>
 ```
+
 9 - Add an event handler.
+
 **Note**:  In the future events will also be "discoverable" and will also be shown on the dermatology test page.
  
 **Note II**:  The most common event is the "click" event, when fired it typically has the following params:
@@ -130,4 +135,5 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </script>
 ```
 10 - The final worked example can be seen here [My-first-Visualization.html](http://rawgit.com/hpcc-systems/Visualization/master/demos/wiki/My-first-Visualization.html).
+
 You can see the sources here:  [My-first-Visualization.html](https://github.com/hpcc-systems/Visualization/blob/master/demos/wiki/My-first-Visualization.html)
