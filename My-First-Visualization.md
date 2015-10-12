@@ -63,7 +63,7 @@ _see [Including the Framework](https://github.com/hpcc-systems/Visualization/wik
 </script>
 ```
 6 - Load some Data.  
-Note:  Data is loaded in two steps ```columns``` and ```data```.  The structure of the data has been designed to resemble a spreadsheet, where the columns call wold be row 0 and the data would be the rest.
+Note:  Data is loaded in two steps ```columns``` and ```data```.  The structure of the data has been designed to resemble a spreadsheet, where the columns call would be row 0 and the data would be the rest.
 Note II:  The reason for two separate calls, is that often you want to initialize a chart before the actual data arrives.
 ```html
 <script>
