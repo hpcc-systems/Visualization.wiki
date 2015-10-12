@@ -26,11 +26,14 @@ The pre-built framework is available at the following locations:
 ...
 </head>
 ```
+
 ###Non-AMD
 While you can technically use the CDN server, you will manually need to resolve all the dependencies and since Bower will do that for you we recommend you use that...
+
 ##Bower Releases
-1. Install Bower:  _todo_ - include link to bower getting started
+1. Install Bower:  http://bower.io/#install-bower
 2. ```bower install hpcc-viz```
+
 ###AMD
 ```html
 <head>
