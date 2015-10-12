@@ -32,6 +32,7 @@ While you can technically use the CDN server, you will manually need to resolve 
 
 ##Bower Releases
 1 - Install Bower:  http://bower.io/#install-bower
+
 2 - Create a local bower.json file:  
 ```javascript
 {
