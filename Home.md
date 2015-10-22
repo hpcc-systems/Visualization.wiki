@@ -10,7 +10,7 @@ _(First time here?  See the "Executive Summary" below)_
 
 #Executive Summary
 What makes the _HPCC Visualization Framework_ different from regular charting / visualization libraries:
-* Framework independent (no direct dependencies on JQuery, Dojo, Lodash etc.)
+* Framework independent (no direct dependencies on JQuery, Bootstrap, Dojo, Lodash etc.)
 * Dynamically includes many 3rd party charting libraries:
     * Google
     * C3
