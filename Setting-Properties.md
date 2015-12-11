@@ -25,3 +25,14 @@ Once published each property is available as a setter and a getter for that widg
 ``` 
 Also these published properties are then "discoverable", which allows the framework to create generic test pages like the [dermatology](_todo_ - url) page.
 The final benefit of the publish paradigm is that visualizations can be [serialized / deserialized](https://github.com/hpcc-systems/Visualization/wiki/Serialization) this allows the visualizations to user configured and then saved / restored by the end user.
+
+To discover Publish Parameters run the following:
+
+var params = Persist.discover(widget);
+
+or within requireJS
+
+require(["src/chart/Column","src/other/Persist"], function (Column, Persist) {
+    var params = Persist.discover(Column);
+});
+
