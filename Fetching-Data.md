@@ -1,7 +1,12 @@
 #Fetching Data
 _This page is focused on fetching data from the HPCC Platform_
 ##Fetching from a Workunit Result
-_todo_
+```javascript
+require(["src/marshaller/HTML"], function (DataFactory, HTML) {
+    var marshaller = new HTML()
+         .ddlUrl("http://localhost:8010/WsWorkunits/WUResult.json?Wuid=W20151027-101517&ResultName=lrenn_choroweight_Comp_Ins002_DDL&Widget=ResultWidget")
+});
+```
 ##Fetching from a Roxie Service
 _todo_
 ##Proxies
