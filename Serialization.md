@@ -12,7 +12,5 @@ require(["src/other/Persist","src/chart/Column"], function(Persist, Column) {
         .render();
 
     var serializationString = Persist.serialize(columnChart); // save to DB
-    or
-
 });
 ```
