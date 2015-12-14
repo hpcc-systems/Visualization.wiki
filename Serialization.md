@@ -1,4 +1,4 @@
-Persist takes 3 params the the last 2 being optional
+Persist takes 3 params the the last 2 being optional:<br>
 widget (object), properties (array), includeData (boolean)
 
 the simplest example:
