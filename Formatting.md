@@ -12,7 +12,7 @@ You must also set the corresponding AxisType Publish Parameter to "Time".
 
 _For Regular Number Data:_
 
-All that needs to be set is the (xAxisTickFormat/yAxisTickFormat) Publish Parameter and use the Regular D3 Format String:
+All that needs to be set is the (xAxisTickFormat/yAxisTickFormat) Publish Parameter and use a Regular D3 Format String:
 
 https://github.com/mbostock/d3/wiki/Formatting
 
