@@ -1,4 +1,5 @@
 Building a release consists of the following logical steps:
+
 1. Ensure correct versions of third party libraries are local on the build machine.
 2. Change the version number.
 3. Build the framework.
