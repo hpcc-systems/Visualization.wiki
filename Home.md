@@ -7,6 +7,7 @@ _(First time here?  See the "Executive Summary" below)_
 * [Layouts](https://github.com/hpcc-systems/Visualization/wiki/Layouts)
 * [Serialization](https://github.com/hpcc-systems/Visualization/wiki/Serialization)
 * [Extending the Framework](https://github.com/hpcc-systems/Visualization/wiki/Extending-the-Framework)
+* [Building a Release](https://github.com/hpcc-systems/Visualization/wiki/Building-a-Release)
 
 #Executive Summary
 What makes the _HPCC Visualization Framework_ different from regular charting / visualization libraries:
