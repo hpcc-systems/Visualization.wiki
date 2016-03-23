@@ -37,7 +37,7 @@ And it can be applied to any instance of a Widget (typically a Grid or Marshalle
     Persist.applyTheme(widget, myTheme);
 ```
 
-And they also be removed:
+And they also can be removed:
 ```
     Persist.removeTheme(widget);
 ```
