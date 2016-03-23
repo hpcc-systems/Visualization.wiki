@@ -13,6 +13,7 @@ Published properties are assigned at any level of this hierarchy, for example "c
 The "theming" concept allows you to override the default property values at any level in the hierarchy - even if that property was not explicitly declared at that level.  This "new themed" default value will then become "the" default value for all widgets which are derived from that class.  
 For example, I could create a new theme which:
 * Defaults the "PalleteID" to "Dark2" for "chart_Column":  Now all instances of chart_Column would default to the "Dark2" palette.
+
 **But** had I created the theme so that it:
 * Defaulted the "PalleteID" to "Dark2" for "common_Widget":  Then all widgets which happen to derive from "common_Widget" will also default to the "Dark2" palette (which is basically _all_ the widgets).
 
