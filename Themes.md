@@ -18,6 +18,7 @@ For example, I could create a new theme which:
 * Defaulted the "PalleteID" to "Dark2" for "common_Widget":  Then all widgets which happen to derive from "common_Widget" will also default to the "Dark2" palette (which is basically _all_ the widgets).
 
 Here is an example of a theme:
+```
     var myTheme = {
         "common_Widget": {
             "surfaceTitleFontSize": 16, 
@@ -29,12 +30,16 @@ Here is an example of a theme:
             ...
         }
     };
+```
 
 And it can be applied to any instance of a Widget (typically a Grid or Marshaller):
+```
     Persist.applyTheme(widget, myTheme);
+```
 
 And they also be removed:
+```
     Persist.removeTheme(widget);
-
+```
 
  
