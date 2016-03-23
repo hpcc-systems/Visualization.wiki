@@ -6,6 +6,7 @@ _(First time here?  See the "Executive Summary" below)_
 * [Events](https://github.com/hpcc-systems/Visualization/wiki/Events)
 * [Layouts](https://github.com/hpcc-systems/Visualization/wiki/Layouts)
 * [Serialization](https://github.com/hpcc-systems/Visualization/wiki/Serialization)
+* [Themes](https://github.com/hpcc-systems/Visualization/wiki/Themes)
 * [Extending the Framework](https://github.com/hpcc-systems/Visualization/wiki/Extending-the-Framework)
 * [Building a Release](https://github.com/hpcc-systems/Visualization/wiki/Building-a-Release)
 
