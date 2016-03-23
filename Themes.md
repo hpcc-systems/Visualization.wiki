@@ -42,4 +42,4 @@ And they also be removed:
     Persist.removeTheme(widget);
 ```
 
- 
+You can see the theming in action on the dermatology page (there is a theme drop down on the top right).
