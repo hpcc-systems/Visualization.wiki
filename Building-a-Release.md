@@ -13,8 +13,7 @@ Most of these steps have been automated in gulp, as an example here are the step
 git fetch upstream
 git checkout candidate-1.10.0
 git reset --hard upstream/candidate-1.10.0
-npm install
-bower install
+npm install && npm update && bower install && bower update
 gulp bump --version 1.10.0-rc2
 gulp tag-release --upstream
 ```
