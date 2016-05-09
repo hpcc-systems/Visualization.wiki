@@ -3,6 +3,7 @@
 * git
 * node:  https://nodejs.org/en/download/ 
 
+## Create a working folder
 ```
 mkdir ./someDir
 cd ./someDir
