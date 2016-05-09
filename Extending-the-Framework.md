@@ -1,6 +1,6 @@
 # Setting up a development environment
 ## Prerequisites 
-* git
+* git (windows:  https://git-for-windows.github.io/)
 * node:  https://nodejs.org/en/download/ 
 
 ## Create a working folder
