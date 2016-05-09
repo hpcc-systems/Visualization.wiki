@@ -14,3 +14,8 @@ npm install -g bower
 npm install
 bower install
 ```
+
+A quick way to test your environment is to launch the unit tests:
+```
+npm test
+```
