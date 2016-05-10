@@ -1,4 +1,4 @@
-- Identify bower dependency name and version for the resource being added.
+- Identify bower dependency name and version for the resource being added. (In this case it's "venn.js")
 
 ![](https://snag.gy/Kp54rk.jpg)
 
