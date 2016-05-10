@@ -1,4 +1,7 @@
 - Identify bower dependency name and version for the resource being added.
+
+![](https://snag.gy/Kp54rk.jpg)
+
 - Open **bower.json** and add the file(s) to the “dependencies” section.
 
 ![](https://snag.gy/pNlHRE.jpg)
