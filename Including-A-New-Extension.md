@@ -1,8 +1,8 @@
-- Identify bower dependency name and version for the resource being added. (In this case it's "venn.js" and "0.2.8")
+- Identify bower dependency name and version for the resource being added. (In this case it's *"venn.js"* and *"0.2.8"*)
 
 ![](https://snag.gy/Kp54rk.jpg)
 
-- Open **bower.json** and add the file(s) to the “dependencies” section.
+- Open **bower.json** and add the file(s) to the *“dependencies”* section.
 
 ![](https://snag.gy/pNlHRE.jpg)
 
