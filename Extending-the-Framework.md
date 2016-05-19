@@ -20,3 +20,19 @@ A quick way to test your environment is to launch the unit tests:
 ```
 npm test
 ```
+## Adding a third-party library
+1. Add to bower.json:
+```
+...
+"javascript-auto-complete": "*"
+...
+```
+2. Add to src/config.js:  _You will need to add the reference twice.  Once for local usage and the other for "previewing" directly on GitHub._
+```
+...
+//  For local hosting
+"auto-complete": "../bower_components/javascript-auto-complete/auto-complete",
+...
+//  For GitHub hosting
+"auto-complete": "//" + window.location.hostname + "/Pixabay/JavaScript-autoComplete/master/auto-complete",
+```
