@@ -21,13 +21,14 @@ A quick way to test your environment is to launch the unit tests:
 npm test
 ```
 ## Adding a third-party library
-1. Add to bower.json:
+1 - Add to bower.json:
 ```
 ...
 "javascript-auto-complete": "*"
 ...
 ```
-2. Add to src/config.js:  _You will need to add the reference twice.  Once for local usage and the other for "previewing" directly on GitHub._
+
+2 - Add to src/config.js:  _You will need to add the reference twice.  Once for local usage and the other for "previewing" directly on GitHub._
 ```
 ...
 //  For local hosting
@@ -35,4 +36,17 @@ npm test
 ...
 //  For GitHub hosting
 "auto-complete": "//" + window.location.hostname + "/Pixabay/JavaScript-autoComplete/master/auto-complete",
+```
+
+3 - Add to JavaScript file as needed:
+```
+"use strict";
+(function (root, factory) {
+    if (typeof define === "function" && define.amd) {
+        define(["d3", "../common/SVGWidget", ...,  "auto-complete", "css!./auto-complete"], factory);
+    } else {
+        root.graph_Sankey = factory(root.d3, root.common_SVGWidget, ..., root.autoComplete);
+    }
+}(this, function (d3, SVGWidget, ..., autoComplete) {
+...
 ```
