@@ -29,7 +29,7 @@ git reset --hard upstream/v1.10.4
 npm install && npm update && bower install && bower update
 ```
 
-Next swap out the "bower" version of AM charts for the licensed version:
+Next swap out the "public" version of AM charts for the licensed version (ensure you are swapping in a matching version!):
 ```
 rm -rf ./bower_components/amcharts3
 cp ./licensed_amchart3 ./bower_components/amcharts3
