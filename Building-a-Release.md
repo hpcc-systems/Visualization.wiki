@@ -18,3 +18,24 @@ gulp bump --version 1.10.0-rc2
 gulp tag-release --upstream
 ```
 Note:  The "bX.Y.Z" branch is needed for any project which wants to include the Framework as a submodule @ a given tag (vX.Y.Z), this is due to a limitation in git submodule, which will fail to get a tagged version if no branch contains its commit hash.
+
+## Building with a licensed copy of AM Charts:
+First fetch the sources for the version you want to build:
+```
+git fetch upstream
+git fetch --tags upstream
+git checkout v1.10.4
+git reset --hard upstream/v1.10.4
+npm install && npm update && bower install && bower update
+```
+
+Next swap out the "bower" version of AM charts for the licensed version:
+```
+rm -rf ./bower_components/amcharts3
+cp ./licensed_amchart3 ./bower_components/amcharts3
+```
+
+Build the local release:
+```
+gulp build-all
+```
