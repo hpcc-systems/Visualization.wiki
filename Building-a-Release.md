@@ -35,7 +35,7 @@ rm -rf ./bower_components/amcharts3
 cp ./licensed_amchart3 ./bower_components/amcharts3
 ```
 
-Build the local release:
+...and finally do the build:
 ```
 gulp build-all
 ```
