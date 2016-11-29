@@ -33,3 +33,12 @@ _As of [v1.14.6](https://github.com/hpcc-systems/Visualization/blob/v1.14.6/bowe
 * [amchartsImg](https://github.com/amcharts/amcharts3/tree/3.18.0)
 * [simpleheat](https://github.com/mourner/simpleheat/tree/v0.3.0)
 * [autoComplete](https://github.com/Pixabay/JavaScript-autoComplete/tree/1.0.4)
+
+The following libraries are referenced, but not included:
+* [Google Charts](https://developers.google.com/chart/terms)
+* [Google Maps](https://developers.google.com/maps/terms)
+* [OpenStreet](http://www.openstreetmap.org/copyright)
+* [OpenStreet - hot](http://www.openstreetmap.fr/copyright)
+* [OpenStreet - hot](http://www.openstreetmap.fr/copyright)
+* [OpenStreet - Watercolor](http://maps.stamen.com/watercolor)
+* [OpenStreet - Cycle](http://www.thunderforest.com/maps/opencyclemap/)
