@@ -9,6 +9,7 @@ _(First time here?  See the "Executive Summary" below)_
 * [Themes](https://github.com/hpcc-systems/Visualization/wiki/Themes)
 * [Extending the Framework](https://github.com/hpcc-systems/Visualization/wiki/Extending-the-Framework)
 * [Building a Release](https://github.com/hpcc-systems/Visualization/wiki/Building-a-Release)
+* [Third Party Libaraies](https://github.com/hpcc-systems/Visualization/wiki/Third-Party-Libaraies)
 
 #Executive Summary
 What makes the _HPCC Visualization Framework_ different from regular charting / visualization libraries:
