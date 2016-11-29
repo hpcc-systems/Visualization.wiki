@@ -41,3 +41,13 @@ The following libraries are referenced, but not included:
 * [OpenStreet - hot](http://www.openstreetmap.fr/copyright)
 * [OpenStreet - Watercolor](http://maps.stamen.com/watercolor)
 * [OpenStreet - Cycle](http://www.thunderforest.com/maps/opencyclemap/)
+
+### API Keys
+
+There is one API key embedded in the framework:
+* [Google Maps](https://github.com/hpcc-systems/Visualization/blob/v1.14.6/src/map/GMap.js#L5) which can be overridden by setting the “__hpcc_gmap_apikey” global variable on the hosting page (prior to loading the framework).  
+
+Each app should use their own key and restrict the usage of that key to their specific domain via [Google API Console](https://console.developers.google.com)
+
+**If an app uses the default key it will run the risk of hitting the free quota limit (on quantity and/or frequency)**
+
