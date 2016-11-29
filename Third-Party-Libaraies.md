@@ -39,6 +39,5 @@ The following libraries are referenced, but not included:
 * [Google Maps](https://developers.google.com/maps/terms)
 * [OpenStreet](http://www.openstreetmap.org/copyright)
 * [OpenStreet - hot](http://www.openstreetmap.fr/copyright)
-* [OpenStreet - hot](http://www.openstreetmap.fr/copyright)
 * [OpenStreet - Watercolor](http://maps.stamen.com/watercolor)
 * [OpenStreet - Cycle](http://www.thunderforest.com/maps/opencyclemap/)
