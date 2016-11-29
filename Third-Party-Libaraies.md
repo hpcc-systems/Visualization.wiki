@@ -1,4 +1,4 @@
-_As of [v1.14.6](https://github.com/hpcc-systems/Visualization/blob/v1.14.6/bower.json#L39-L52) the following libraries are bundled in the AMD distribution via bower_
+_As of [v1.14.6](https://github.com/hpcc-systems/Visualization/blob/v1.14.6/src/loader.js#L11-L47) the following libraries are bundled in the AMD distribution via npm/bower_
 * [css](https://github.com/guybedford/require-css/tree/0.1.8)
 * [css-builder](https://github.com/guybedford/require-css/tree/0.1.8)
 * [normalize](https://github.com/guybedford/require-css/tree/0.1.8)
