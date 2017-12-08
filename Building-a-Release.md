@@ -8,18 +8,18 @@ Building a release consists of the following logical steps:
 6. Tag the version.
 7. Push the branch + Tag to GitHub.
 
-Most of these steps have been automated in gulp, as an example here are the steps used to create v1.18.0-rc4:
+Most of these steps have been automated in gulp, as an example here are the steps used to create **v1.18.0-rc4**:
 ```
 git fetch upstream
 git checkout candidate-1.18.x
 git reset --hard upstream/candidate-1.18.x
 npm install
-npm run bump -- --version 1.10.0-rc2
+npm run bump -- --version 1.18.0-rc4
 npm run tag-release -- --upstream
 ```
 Note:  The "bX.Y.Z" branch is needed for any project which wants to include the Framework as a submodule @ a given tag (vX.Y.Z), this is due to a limitation in git submodule, which will fail to get a tagged version if no branch contains its commit hash.
 
-For older releases (prior to 1.18.0-rc3) use:
+For older releases (**prior to 1.18.0-rc3**) use:
 ```
 git fetch upstream
 git checkout candidate-1.10.0
