@@ -8,8 +8,8 @@ The pre-built framework is available at the following locations:
 
 **Note II**:  AMD Will only load the required dependencies as needed, IOW the C3 sources will not be loaded until you "require" your first C3 Chart.
 
-##CDN Server
-###AMD
+## CDN Server
+### AMD
 ```html
 <head>
 ...
@@ -27,10 +27,10 @@ The pre-built framework is available at the following locations:
 </head>
 ```
 
-###Non-AMD
+### Non-AMD
 While you can technically use the CDN server, you will manually need to resolve all the dependencies and since Bower will do that for you we recommend you use that...
 
-##Bower Releases
+## Bower Releases
 1 - Install Bower:  http://bower.io/#install-bower
 
 2 - Create a local bower.json file:  
@@ -51,7 +51,7 @@ While you can technically use the CDN server, you will manually need to resolve 
 
 3 - In your web folder run ```bower install hpcc-viz```
 
-###AMD
+### AMD
 ```html
 <head>
 ...
@@ -68,7 +68,7 @@ While you can technically use the CDN server, you will manually need to resolve 
 ...
 </head>
 ```
-###Non-AMD
+### Non-AMD
 ```html
 <head>
 ...
@@ -121,8 +121,8 @@ While you can technically use the CDN server, you will manually need to resolve 
 ...
 </head>
 ```
-##GitHub Releases
-###AMD
+## GitHub Releases
+### AMD
 This is similar to Bower except you need to manually download the built files from:  https://github.com/hpcc-systems/Visualization/releases
 ```html
 <head>
@@ -140,5 +140,5 @@ This is similar to Bower except you need to manually download the built files fr
 ...
 </head>
 ```
-###Non-AMD
+### Non-AMD
 While you can technically use the built files on the GitHub server, you will manually need to resolve all the dependencies and since Bower will do that for you we recommend you use that...
