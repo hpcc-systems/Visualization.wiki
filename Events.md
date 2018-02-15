@@ -1,4 +1,4 @@
-#Events
+# Events
 _In the future events will be "discoverable" like [Published Properties](https://github.com/hpcc-systems/Visualization/wiki/Setting Properties)_
  and will also be shown on the dermatology test page. 
 The most common event is the "click" event, when fired it typically has the following params:
