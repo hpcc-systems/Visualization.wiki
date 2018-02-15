@@ -1,4 +1,4 @@
-#My First Visualization
+# My First Visualization
 This walk-though will:
 * Embed a simple Column Chart in a web page.
 * Load it with some simple data.
