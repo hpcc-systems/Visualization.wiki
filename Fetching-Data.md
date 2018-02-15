@@ -1,6 +1,6 @@
-#Fetching Data
+# Fetching Data
 _This page is focused on fetching data from the HPCC Platform_
-##Fetching from a Workunit Result
+## Fetching from a Workunit Result
 ```javascript
 require(["src/marshaller/HTML"], function (HTML) {
     var marshaller = new HTML()
@@ -10,7 +10,7 @@ require(["src/marshaller/HTML"], function (HTML) {
 
 });
 ```
-##Fetching from a Roxie Service
+## Fetching from a Roxie Service
 _todo_
-##Proxies
+## Proxies
 _todo_
