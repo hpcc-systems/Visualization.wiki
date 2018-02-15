@@ -11,7 +11,7 @@ _(First time here?  See the "Executive Summary" below)_
 * [Building a Release](https://github.com/hpcc-systems/Visualization/wiki/Building-a-Release)
 * [Third Party Libaraies](https://github.com/hpcc-systems/Visualization/wiki/Third-Party-Libaraies)
 
-#Executive Summary
+# Executive Summary
 What makes the _HPCC Visualization Framework_ different from regular charting / visualization libraries:
 * Framework independent (no direct dependencies on JQuery, Bootstrap, Dojo, Lodash etc.)
 * Dynamically includes many 3rd party charting libraries:
