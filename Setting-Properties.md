@@ -1,4 +1,4 @@
-#Publishing Properties
+# Publishing Properties
 Internally each visualization has a "publish" section which defines which properties are available to the user of that visualization.  For example here are the published properties for the HPCC Pie Chart:
 ```javascript
     Pie.prototype.publish("paletteID", "default", "set", "Palette ID", Pie.prototype._palette.switch(),{tags:["Basic","Shared"]});
