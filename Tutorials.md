@@ -7,3 +7,4 @@
    * [Alternative View](http://bl.ocks.org/GordonSmith/c4816bcfeb03f2f4e9f10b256bfd2e2d)
 6. Roxie Data:
    * [Column Chart](http://bl.ocks.org/GordonSmith/e861d41a234c35cfceb6)
+8. [Layout (Dock Panel + Layered Map)](https://bl.ocks.org/GordonSmith/7d1421e327436c24e215422b4db46d0c)
