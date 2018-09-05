@@ -1,9 +1,25 @@
-# Setting up a development environment
-## Prerequisites 
+#v2.x.x
+## Setting up a development environment
+### Prerequisites 
 * git (windows:  https://git-for-windows.github.io/)
 * node:  https://nodejs.org/en/download/ 
 
-## Create a working folder
+### Create a working folder
+```
+git clone https://github.com/hpcc-systems/Visualization.git hpcc-js
+cd hpcc-js
+git checkout candidate-2.x.x
+npm install
+npm run build-dev
+```
+
+#v1.x.x
+## Setting up a development environment
+### Prerequisites 
+* git (windows:  https://git-for-windows.github.io/)
+* node:  https://nodejs.org/en/download/ 
+
+### Create a working folder
 ```
 mkdir ./someDir
 cd ./someDir
@@ -20,7 +36,7 @@ A quick way to test your environment is to launch the unit tests:
 ```
 npm test
 ```
-## Adding a third-party library
+### Adding a third-party library
 1 - Add to bower.json:
 ```
 ...
