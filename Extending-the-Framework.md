@@ -1,7 +1,8 @@
-# v2.x.x - Setting up a development environment
 ### Prerequisites 
 * git (windows:  https://git-for-windows.github.io/)
 * node:  https://nodejs.org/en/download/ 
+
+# v2.x.x - Setting up a development environment
 
 ### Create a working folder
 ```
@@ -13,9 +14,6 @@ npm run build-dev
 ```
 
 # v1.x.x - Setting up a development environment
-### Prerequisites 
-* git (windows:  https://git-for-windows.github.io/)
-* node:  https://nodejs.org/en/download/ 
 
 ### Create a working folder
 ```
