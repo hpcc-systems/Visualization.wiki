@@ -49,7 +49,7 @@ Rather than relying on unpkg to cache and resolve the libraries from the npm rep
 
 1. Install npm - the easiest way to do this is to install the latest LTS version of Node JS from:  https://nodejs.org/en/download
 2. Create a new "package.json" file in the root folder for your project (if it doesn't already exist):
-```
+```bash
 npm init
 ```
 Simply selecting the defaults for all the prompts should produce a bare-bones package.json file:
@@ -70,12 +70,12 @@ Simply selecting the defaults for all the prompts should produce a bare-bones pa
 ```
 
 3. Install the libraries you need (npm will automatically download all dependencies for you).  The `-s` option will save a reference to it in your package.json:
-```
+```bash
 npm install -s @hpcc-js/chart
 ```
 
 Once completed your package.json file will now contain a versioned reference to your new dependency:
-```
+```json
 {
   "name": "@hpcc-js/iife_npm",
   "version": "1.0.0",
