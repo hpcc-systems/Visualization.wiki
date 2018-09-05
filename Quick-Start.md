@@ -1,12 +1,14 @@
 All @hpcc-js packages are published to the [NPM repository](https://www.npmjs.com/~hpcc-js) and support AMD, CommonJS, IIFE and ES6 style modules.  They also include support for the "unpkg" CDN server.
 
-You can find several boilerplate examples here (tl;dr):
-* ["unpkg" + "iife"](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/iife_unpkg)
-* ["RequireJS" + "AMD"](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/amd)
+You can find several boilerplate examples here:
+* ["iife" + "unpkg"](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/iife_unpkg)
+* ["iife" + "npm"](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/iife_npm)
+* ["AMD" + "unpkg"](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/amd_unpkg)
+* ["AMD" + "npm"](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/amd_npm)
 * ["WebPack" + "npm"](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/webpack)
 * ["Rollup.js" + "npm"](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/rollup)
 
-## Using the "unpkg" Server + "iife" [(link)](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/iife_unpkg)
+## Using "iife" with the "unpkg" Server [(link)](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/iife_unpkg)
 The quickest way to get started is to simply reference the required packages directly from "unpkg" servers.  The main downside to this, is that you need to manually include all dependencies and need to take care of global namespace pollution:
 
 ```html
@@ -40,7 +42,66 @@ The quickest way to get started is to simply reference the required packages dir
             ;
     </script>
 </body>
+```
 
+## Using "iife" with "npm" [(link)](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/iife_npm)
+Rather than relying on unpkg to cache and resolve the libraries from the npm repository, this example downloads the libraries to the local development folder using the node package manger (npm) command line tool.
+
+1. Install npm - the easiest way to do this is to install the latest LTS version of Node JS from:  https://nodejs.org/en/download
+2. Create a "package.json" file in the root folder for your project (if it doesn't already exist):
+```json
+{
+  "private": true,
+  "name": "@hpcc-js/demo-quickstart-iife_npm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+  },
+  "author": "",
+  "license": "Apache-2.0"
+}
+```
+3. Install the libraries you need (npm will automatically download all dependencies for you).  The `-s` option will save a reference to it in your package.json:
+```
+npm install -s @hpcc-js/chart
+```
+
+Once installed we can now replace any references to "unpkg" with the locally installed files: 
+```html
+<head>
+...
+    <script src="node_modules/@hpcc-js/common/dist/index.min.js"></script>
+    <script src="node_modules/@hpcc-js/api/dist/index.min.js"></script>
+    <script src="node_modules/@hpcc-js/chart/dist/index.min.js"></script>
+    <script>
+        var Column = window["@hpcc-js/chart"].Column;
+    </script>
+...
+</head>
+
+<body>
+    <div id="placeholder">
+        <!--  Placeholder for Visualization  -->
+    </div>
+    <script>
+        var columnChart = new Column()      //  Create new instance of Column
+            .target("placeholder")          //  Nominate target on web page 
+            .columns(["Subject", "Result"]) //  Set "Columns"
+            .data([                         //  Set "Data"
+                ["English", 45],
+                ["Irish", 28],
+                ["Math", 98],
+                ["Geography", 48],
+                ["Science", 82]
+            ])
+            .render()                       //  Render
+            ;
+    </script>
+</body>
 ```
 
 ## Using the "WebPack" + "npm" [(link)](https://github.com/hpcc-systems/Visualization/tree/master/demos/quickstart/webpack)
