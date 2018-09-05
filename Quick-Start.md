@@ -48,23 +48,27 @@ The quickest way to get started is to simply reference the required packages dir
 Rather than relying on unpkg to cache and resolve the libraries from the npm repository, this example downloads the libraries to the local development folder using the node package manger (npm) command line tool.
 
 1. Install npm - the easiest way to do this is to install the latest LTS version of Node JS from:  https://nodejs.org/en/download
-2. Create a "package.json" file in the root folder for your project (if it doesn't already exist):
+2. Create a new "package.json" file in the root folder for your project (if it doesn't already exist):
+```
+npm init
+```
+Simply selecting the defaults for all the prompts should produce a bare-bones package.json file:
 ```json
 {
-  "private": true,
-  "name": "@hpcc-js/demo-quickstart-iife_npm",
+  "name": "@hpcc-js/iife_npm",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "dependencies": {},
+  "devDependencies": {},
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "dependencies": {
-  },
   "author": "",
-  "license": "Apache-2.0"
+  "license": "ISC"
 }
 ```
+
 3. Install the libraries you need (npm will automatically download all dependencies for you).  The `-s` option will save a reference to it in your package.json:
 ```
 npm install -s @hpcc-js/chart
@@ -73,21 +77,20 @@ npm install -s @hpcc-js/chart
 Once completed your package.json file will now contain a versioned reference to your new dependency:
 ```
 {
-  "private": true,
-  "name": "@hpcc-js/demo-quickstart-iife_npm",
+  "name": "@hpcc-js/iife_npm",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "dependencies": {
     "@hpcc-js/chart": "^2.1.0"
   },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "author": "",
-  "license": "Apache-2.0"
+  "license": "ISC"
 }
-
 ```
 
 Now we can replace any references to "unpkg" from the previous example, with the locally installed equivalent files: 
