@@ -1,5 +1,4 @@
-# v2.x.x
-## Setting up a development environment
+# v2.x.x - Setting up a development environment
 ### Prerequisites 
 * git (windows:  https://git-for-windows.github.io/)
 * node:  https://nodejs.org/en/download/ 
@@ -13,8 +12,7 @@ npm install
 npm run build-dev
 ```
 
-# v1.x.x
-## Setting up a development environment
+# v1.x.x - Setting up a development environment
 ### Prerequisites 
 * git (windows:  https://git-for-windows.github.io/)
 * node:  https://nodejs.org/en/download/ 
