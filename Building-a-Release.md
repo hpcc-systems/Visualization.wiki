@@ -1,3 +1,41 @@
+# v2.x.x
+All of the steps have been automated in package.json, as an example here are the steps used to create the various **v2.x.x** builds:
+
+### Prerequisites
+
+* Install Node + NPM (if unsure use latest LTS version):  
+    https://nodejs.org/en/download/
+* Clone the repository
+```
+git clone https://github.com/hpcc-systems/Visualization.git hpcc-js
+cd hpcc-js
+```
+* Checkout a candidate branch
+```
+git checkout candidate-2.x.x
+```
+* Install dependencies
+```
+npm install
+```
+
+### Building for Local development
+```
+npm run build-dev
+```
+
+### Full build and minimization
+```
+npm run build
+npm run minimize
+```
+
+### Full Release (version bump, build and publish)
+```
+npm run publish
+```
+
+# v1.x.x
 Building a release consists of the following logical steps:
 
 1. Ensure correct versions of third party libraries are local on the build machine.
