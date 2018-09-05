@@ -70,7 +70,27 @@ Rather than relying on unpkg to cache and resolve the libraries from the npm rep
 npm install -s @hpcc-js/chart
 ```
 
-Once installed we can now replace any references to "unpkg" with the locally installed files: 
+Once completed your package.json file will now contain a versioned reference to your new dependency:
+```
+{
+  "private": true,
+  "name": "@hpcc-js/demo-quickstart-iife_npm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@hpcc-js/chart": "^2.1.0"
+  },
+  "author": "",
+  "license": "Apache-2.0"
+}
+
+```
+
+Now we can replace any references to "unpkg" from the previous example, with the locally installed equivalent files: 
 ```html
 <head>
 ...
