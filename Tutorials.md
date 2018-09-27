@@ -8,3 +8,4 @@
 6. Roxie Data:
    * [Column Chart](http://bl.ocks.org/GordonSmith/e861d41a234c35cfceb6)
 8. [Layout (Dock Panel + Layered Map)](https://bl.ocks.org/GordonSmith/7d1421e327436c24e215422b4db46d0c)
+9. [IMDB Graph Explorer](https://github.com/hpcc-systems/Visualization/tree/master/demos/imdb)
