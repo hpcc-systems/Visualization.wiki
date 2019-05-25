@@ -10,9 +10,9 @@ All of the steps have been automated in package.json, as an example here are the
 git clone https://github.com/hpcc-systems/Visualization.git hpcc-js
 cd hpcc-js
 ```
-* Checkout a candidate branch
+* Checkout the master branch
 ```
-git checkout candidate-2.x.x
+git checkout master
 ```
 * Install dependencies
 ```
