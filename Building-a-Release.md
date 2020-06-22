@@ -46,12 +46,14 @@ Building a release consists of the following logical steps:
 6. Tag the version.
 7. Push the branch + Tag to GitHub.
 
+**Note:**  npm 12 + gulp 3 do not work well together, the solution was to force "graceful-fs" to version "4.2.3".
+
 Most of these steps have been automated in gulp, as an example here are the steps used to create **v1.18.0-rc4**:
 ```
 git fetch upstream
 git checkout candidate-1.18.x
 git reset --hard upstream/candidate-1.18.x
-npm install
+npm ci
 npm run bump -- --version 1.18.0-rc4
 npm run tag-release -- --upstream
 ```
